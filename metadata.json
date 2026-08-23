@@ -1,0 +1,6 @@
+{
+  "name": "Aura Mind & Vibe Sanctuary",
+  "description": "An empathetic, tactile mental wellness and mood reflection companion for young adults with AI Listening Room, breathwork pacers, thought detangler, and soundscapes.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
